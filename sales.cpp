@@ -87,13 +87,13 @@ double get_amount()
 	cout << "Enter new Sales Amount: ";
 	cin >> amount;
 
-	if (cin.fail());
+	if (cin.fail())
 	{
 		cin.clear();
-		cin.ignore(numeric_limits<streamsize>::max(), '\n');
+		cin.ignore(1000, '\n');
 		throw runtime_error("Invalid double value.");
 	}
-	cin.ignore(numeric_limits<streamsize>::max(), '\n');
+	
 	return amount;
 }
 
